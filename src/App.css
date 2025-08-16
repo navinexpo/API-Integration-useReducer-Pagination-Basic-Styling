@@ -1,0 +1,96 @@
+/* Full page centering */
+body {
+  font-family: Arial, sans-serif;
+  background: #0f3c61; /* matches your screenshot’s blue */
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: flex-start; /* keep top aligned */
+  min-height: 100vh;
+}
+
+/* Main container */
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 700px; /* restrict width so table doesn't stretch left */
+}
+
+/* Title */
+.title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #28a745; /* green like your screenshot */
+}
+
+/* Search box */
+input[type="text"] {
+  display: block;
+  margin: 0 auto 20px auto;
+  padding: 10px;
+  width: 80%;
+  max-width: 300px;
+  border: 1px solid rgb(161, 181, 235);
+  border-radius: 5px;
+  text-align: center;
+}
+
+/* Table */
+table {
+  margin: 0 auto 20px auto; /* centers the table */
+  width: 100%;
+  max-width: 600px;
+  border-collapse: collapse;
+  background: rgb(62, 128, 79);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+  border: 1px solid rgb(207, 89, 89);
+  padding: 12px;
+  text-align: center;
+}
+
+table th {
+  background: #444;
+  color: rgb(137, 221, 59);
+}
+
+table tr:nth-child(even) {
+  background: #5a3535;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+button {
+  margin: 0 5px;
+  padding: 8px 14px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+button:disabled {
+  background: rgb(70, 126, 121);
+  cursor: not-allowed;
+}
+
+span {
+  font-weight: bold;
+  margin: 0 10px;
+}
